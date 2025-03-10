@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+
+<!--  -->
+<link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+    
+    <section class="py-5">
+        <div class="container">
+
+            <h1 class="my-3"> Product </h1>
+
+            <label for="productName">ProductName:</label>
+            <input type="text" class="form-control" id="productName">
+
+            <label for="productPrice">ProductPrice:</label>
+            <input type="number" class="form-control" id="productPrice">
+
+            <label for="productCateg">ProductCateg:</label>
+            <input type="text" class="form-control" id="productCateg">
+
+            <label for="productDesc">ProductDesc:</label>
+            <input type="text" class="form-control" id="productDesc">
+
+            <label for="productCount">ProductCount:</label>
+            <input type="number" class="form-control" id="productCount">
+
+
+            <button class="btn btn-info mt-3" onclick="addProdcut()"> Add Product</button>
+            <button class="btn btn-warning mt-3" onclick=" deleteAll()"> Delete All</button>
+
+
+            <input type="text" id="search" placeholder="search" 
+            class="form-control w-50 my-3 m-auto" onkeyup="searchProduct(this.value)">
+
+
+            <!--  -->
+            <table class="table mt-5 text-center table-bordered">
+                <thead class="table-dark">
+                    <th>ID</th>
+                    <th>ProductName</th>
+                    <th>ProductPrice</th>
+                    <th>ProductCateg</th>
+                    <th>ProductDesc</th>
+                    <th>Delete</th>
+                    <th>Update</th>
+                </thead>
+
+                <tbody id="tBody">
+
+                </tbody>
+            </table>
+
+        </div>
+    </section>
+
+
+<!--  -->
+
+<!--  -->
+<script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
